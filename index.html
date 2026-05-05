@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Duneveil Chronicles — Institutional Digital Museum</title>
+
+  <meta name="description" content="Duneveil Chronicles is an institutional-grade digital museum exploring existential perception, contemporary digital art, and conceptual curation frameworks." />
+
+  <meta property="og:title" content="Duneveil Chronicles — Institutional Digital Museum" />
+  <meta property="og:description" content="A museum-grade digital institution for existential and conceptual art." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior:smooth; }
+    body { background:#000; color:#fff; }
+
+    .sidebar {
+      position:fixed;
+      left:0;
+      top:0;
+      width:260px;
+      height:100vh;
+      padding:2rem;
+      border-right:1px solid rgba(255,255,255,0.08);
+    }
+
+    .main { margin-left:260px; }
+
+    .nav-item {
+      display:block;
+      margin:12px 0;
+      color:#777;
+      font-size:14px;
+    }
+
+    .nav-item:hover { color:#fff; }
+
+    .section {
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:6rem 3rem;
+      border-bottom:1px solid rgba(255,255,255,0.05);
+    }
+
+    .fade-in {
+      opacity:0;
+      transform:translateY(20px);
+      animation:fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity:1; transform:translateY(0); }
+    }
+
+    .card:hover { transform:scale(1.02); transition:0.4s ease; }
+
+    .tag {
+      display:inline-block;
+      border:1px solid rgba(255,255,255,0.2);
+      padding:4px 10px;
+      border-radius:999px;
+      font-size:11px;
+      color:#aaa;
+      margin:4px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <h1 class="text-xl mb-6" style="font-family:'Playfair Display',serif;">DUNEVEIL</h1>
+
+  <div class="text-xs text-gray-500 mb-8">INSTITUTIONAL DIGITAL MUSEUM</div>
+
+  <a class="nav-item" href="#home">Institution</a>
+  <a class="nav-item" href="#framework">Curatorial Framework</a>
+  <a class="nav-item" href="#exhibition">Exhibitions</a>
+  <a class="nav-item" href="#program">Exhibition Program</a>
+  <a class="nav-item" href="#partnerships">Partnerships</a>
+  <a class="nav-item" href="#press">Press & Media</a>
+  <a class="nav-item" href="#artist">Director</a>
+  <a class="nav-item" href="#contact">Contact</a>
+</div>
+
+<div class="main">
+
+<!-- HERO -->
+<section id="home" class="section text-center">
+  <div class="fade-in">
+    <h1 class="text-6xl md:text-8xl font-bold tracking-widest" style="font-family:'Playfair Display',serif;">
+      DUNEVEIL CHRONICLES
+    </h1>
+
+    <p class="mt-8 text-gray-400 max-w-3xl mx-auto">
+      An institutional-grade digital museum dedicated to existential perception, conceptual systems, and contemporary digital curation.
+    </p>
+
+    <div class="mt-8">
+      <span class="tag">Digital Institution</span>
+      <span class="tag">Contemporary Art Museum</span>
+      <span class="tag">Conceptual Curation</span>
+    </div>
+  </div>
+</section>
+
+<!-- FRAMEWORK -->
+<section id="framework" class="section">
+  <div class="max-w-3xl text-center fade-in">
+    <h2 class="text-3xl mb-8">Curatorial Framework</h2>
+    <p class="text-gray-400 leading-loose">
+      Duneveil Chronicles operates as a structured curatorial institution.
+      Its framework is built on perception theory, identity fragmentation, and digital ontology.
+      
+      Each work is treated as an archival artifact within an evolving conceptual system.
+    </p>
+  </div>
+</section>
+
+<!-- EXHIBITION -->
+<section id="exhibition" class="section">
+  <div class="w-full max-w-6xl">
+    <h2 class="text-center text-2xl mb-16 tracking-widest">INSTITUTIONAL EXHIBITIONS</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <div class="text-center card">
+        <img src="https://via.placeholder.com/600" class="rounded-2xl" />
+        <h3 class="mt-6">Perception Study I</h3>
+        <p class="text-gray-500 text-sm">Identity collapse as visual language</p>
+      </div>
+
+      <div class="text-center card">
+        <img src="https://via.placeholder.com/600" class="rounded-2xl" />
+        <h3 class="mt-6">Perception Study II</h3>
+        <p class="text-gray-500 text-sm">Observer-dependent reality systems</p>
+      </div>
+
+      <div class="text-center card">
+        <img src="https://via.placeholder.com/600" class="rounded-2xl" />
+        <h3 class="mt-6">Perception Study III</h3>
+        <p class="text-gray-500 text-sm">Existence as unstable structure</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section id="program" class="section text-center">
+  <div class="max-w-3xl fade-in">
+    <h2 class="text-3xl mb-8">Exhibition Program</h2>
+    <p class="text-gray-400 leading-loose">
+      The museum operates through rotating conceptual exhibitions,
+      allowing works to evolve contextually across time, perception, and interpretation.
+    </p>
+  </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+<section id="partnerships" class="section text-center">
+  <div class="max-w-3xl fade-in">
+    <h2 class="text-3xl mb-8">Institutional Partnerships</h2>
+    <p class="text-gray-400 leading-loose">
+      Duneveil Chronicles is open to collaborations with contemporary art institutions,
+      digital galleries, curators, and cultural organizations.
+    </p>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section id="press" class="section text-center">
+  <div class="max-w-3xl fade-in">
+    <h2 class="text-3xl mb-8">Press & Media Kit</h2>
+    <p class="text-gray-400 leading-loose">
+      Official documentation, curatorial statements, and institutional materials are available for media and exhibition proposals.
+    </p>
+
+    <a href="#" class="mt-8 inline-block px-8 py-3 border border-white rounded-xl hover:bg-white hover:text-black transition">
+      Download Institutional Kit (PDF)
+    </a>
+  </div>
+</section>
+
+<!-- ARTIST / DIRECTOR -->
+<section id="artist" class="section text-center">
+  <div class="max-w-3xl fade-in">
+    <h2 class="text-3xl mb-8">Director / Curator Statement</h2>
+    <p class="text-gray-400 leading-loose">
+      I construct institutional digital environments where perception becomes the primary medium.
+      This museum is not a collection — it is a curatorial system.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section text-center">
+  <div class="fade-in">
+    <h2 class="text-3xl mb-6">Institutional Contact</h2>
+
+    <p class="text-gray-500 mb-2">For exhibitions, museum collaboration, and curatorial inquiries</p>
+    <p class="text-gray-400">contact@duneveil-museum.art</p>
+
+    <a href="#" class="mt-8 inline-block px-10 py-4 border border-white rounded-xl hover:bg-white hover:text-black transition">
+      Submit Exhibition Proposal
+    </a>
+  </div>
+</section>
+
+<footer class="py-12 text-center text-gray-700 text-xs">
+  Duneveil Chronicles — Institutional Digital Museum Framework
+</footer>
+
+</div>
+
+</body>
+</html>
